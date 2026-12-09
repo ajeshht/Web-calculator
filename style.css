@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+input{
+    width:100%;
+    height: 80px;
+    font-family: 'inter';
+    font-size: 65px;
+    background-color: black;
+    border: none;
+    color: white;
+}
+#result{ 
+    padding: 15px;
+    width: 100%;
+    height: 85px;
+}
+#container{
+    background-color: rgb(71, 217, 254);
+    height: 100vh;
+}
+#card{
+    width: 400px;
+    height: 560px;
+    background-color: black;
+    border-radius: 20px;
+}
+button{ 
+    width: 80px;
+    height: 80px;
+    border-radius:50%;
+    margin: 5px;
+    border: none;
+    color: white;
+    font-size: 22px;
+    font-weight: 400;
+    background-color: rgb(79, 77, 77);
+}
+#buttons-sec{
+    padding: 10px;
+}
+.btn-orange{
+    background-color: orange;
+}
+.btn-ash{
+    background-color: rgb(155, 152, 152);
+    color: black;
+}
